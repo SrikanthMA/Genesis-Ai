@@ -1,8 +1,9 @@
 from fastapi import FastAPI
+from app.core.config import APP_NAME, VERSION
 
 app=FastAPI(
-    title="Genesis AI",
-    version="0.1.0",
+    title="APP_NAME",
+    version="VERSION",
     description="Your Intelligent Desktop Companion"
 )
 
